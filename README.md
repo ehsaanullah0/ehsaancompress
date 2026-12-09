@@ -1,7 +1,5 @@
-# 🗜️ EHSAAN COMPRESS/BG REMOVER
-
 <p align="center">
-<img width="1796" height="876" alt="Ehsaан Compress App Promo Banner" src="https://github.com/user-attachments/assets/0eef5e0b-3d1a-4164-a1da-bfd6bedebb43" />
+ <img width="180" height="180" alt="app-logo" src="https://github.com/user-attachments/assets/949e6cda-f29a-4e71-8c0d-fc61ee77a5d1" />
 </p>
 
 ### **Compress smarter. Keep it clean.**
@@ -14,7 +12,7 @@ Designed to keep things simple.**
 </div>
 
 > [!IMPORTANT]
-> This repo was archived by the owner untill 5th july 2027. the project is now in maintainance mode for that period.
+> this is redesigned version of previous compress with more cleaner and material design
 
 ---
 
@@ -42,17 +40,38 @@ Whether you're preparing an image for a government website, online form, applica
 ---
 
 
-<img width="1352" height="485" alt="{ED7451CB-CC26-4EBF-97B6-B0FB0A4B200B}" src="https://github.com/user-attachments/assets/efe0a7cd-b801-4245-a4db-f038ed2c85e6" />
+<img width="1365" height="736" alt="{1A5D82DC-D393-41FE-A79F-F7A38AA9B6FC}" src="https://github.com/user-attachments/assets/1835618b-70c0-4e77-ad7b-f6d5b6dfb47e" />
 
-<img width="1317" height="525" alt="image" src="https://github.com/user-attachments/assets/eb54d1d7-6eac-4373-bd25-a2c949222d1f" />
+<img width="1354" height="768" alt="{BA135DAB-6A3A-459F-8437-C38422321BD9}" src="https://github.com/user-attachments/assets/4760c111-c14b-4630-9093-8106f2a6e0c6" />
 
-<img width="1212" height="686" src="https://github.com/user-attachments/assets/48dd39cb-be38-42f9-9ae9-c7b33a69974f" />
+<img width="1351" height="768" alt="{F2721450-287C-4B4D-A4A4-55D28D820498}" src="https://github.com/user-attachments/assets/148d6efa-d540-455c-af13-ba4b9017525e" />
 
-<img width="1091" height="697" alt="image" src="https://github.com/user-attachments/assets/a6478006-696d-4b38-834e-bc8ff399991d" />
+<table>
+  <tr>
+    <td align="center">
+   <img width="720" height="1600" alt="Screenshot_20261209-222326" src="https://github.com/user-attachments/assets/b3ffb657-6176-4d5b-ac68-1c86339c27b1" />
+    </td>
+    <td align="center">
+   <img width="720" height="1600" alt="Screenshot_20261209-222504" src="https://github.com/user-attachments/assets/da8de206-1730-4316-9c0e-4a7e83d8eb9a" />
+  </td>
+    <td align="center">
+   <img width="720" height="1600" alt="Screenshot_20261209-222348" src="https://github.com/user-attachments/assets/604bb25f-7395-497c-a757-1db6d3909c3c" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+   <img width="720" height="1600" alt="Screenshot_20261209-222354" src="https://github.com/user-attachments/assets/4212d032-d41d-436e-9093-726dd9f43dbe" />
+    </td>
+    <td align="center">
+   <img width="720" height="1600" alt="Screenshot_20261209-222408" src="https://github.com/user-attachments/assets/bc89e5f1-2985-4a55-abdc-461245f5007c" />
+    </td>
+    <td align="center">
+   <img width="720" height="1600" alt="Screenshot_20261209-222848" src="https://github.com/user-attachments/assets/0e6b8de1-8559-4bb4-acf6-ce39f14d2234" />
+    </td>
+  </tr>
+ <table>
 
-<img width="1333" height="674" alt="{77E3B5B7-98DB-4B88-AFCA-BA7A7B1F42E6}" src="https://github.com/user-attachments/assets/c5313ab1-926a-4d05-a512-1790f0987181" />
-
-
+---
 
 ## 💡 MADE FOR REAL-WORLD UPLOADS
 
@@ -66,21 +85,6 @@ No complicated software.
 No unnecessary workflow.
 
 Just get the file small enough and move on.
-
----
-
-## 🎨 THE EHSAAN STYLE
-
-EHSAAN COMPRESS is part of the **EHSAAN** digital project.
-
-The idea is simple:
-
-> **Useful tools should feel simple.**
-
-Clean interfaces.
-Minimal distractions.
-Useful controls.
-No unnecessary clutter.
 
 ---
 
@@ -104,55 +108,43 @@ That means your images don't need to become part of some mysterious cloud storag
 
 ---
 
-## 🌐 LIVE
+<p align="center">
+  <a href="https://ehsaan.odoo.com/support">
+    <img height="68" alt="btn-support-ehsaanplay" src="https://github.com/user-attachments/assets/6cb0098c-350c-4da9-93e0-01b3f881f488" />
+  </a>
+</p>
 
-### **EHSAAN COMPRESS**
+ <div align="center">
 
-**Compress your images.
-Keep control of your files.**
+## MORE FROM EHSAAN
 
-[<img width="212" height="56" src="https://github.com/user-attachments/assets/9151bdd1-3a42-49ba-948d-89356ceaf511" />](https://ehsaancompress.ai.studio/)
+
+<p align="center">
+  <a href="https://instagram.com/csehsaan">
+    <img src="https://img.shields.io/badge/INSTAGRAM-D3D3D3?style=for-the-badge&logo=instagram&logoColor=111111&labelColor=D3D3D3" />
+  </a>
+  <a href="https://facebook.com/csehsaan">
+    <img src="https://img.shields.io/badge/FACEBOOK-D3D3D3?style=for-the-badge&logo=facebook&logoColor=111111&labelColor=D3D3D3" />
+  </a>
+  <a href="https://x.com/csehsaan">
+    <img src="https://img.shields.io/badge/X_TWITTER-D3D3D3?style=for-the-badge&logo=x&logoColor=111111&labelColor=D3D3D3" />
+  </a>
+  <a href="https://youtube.com/@csehsaan">
+    <img src="https://img.shields.io/badge/YOUTUBE-D3D3D3?style=for-the-badge&logo=youtube&logoColor=111111&labelColor=D3D3D3" />
+  </a>
+</p>
+
+[EHSAAAN PLAY](https://ehsaanplay.ai.studio)
+[EHSAAN QR](https://ehsaanqr.ai.studio) |
+[EHSAAN FLOW](https://ehsaanflow.ai.studio) |
+[EHSAAN COLOUR](https://ehsaancolour.ai.studio)
 
 ---
 
-## MADE BY EHSAAN ULLAH
-**Make useful things. Make them feel good to use.**
-
-## 💛 SUPPORT THE DEVELOPMENT  [CLICK HERE](https://ehsaan.odoo.com/support)
-
- <sub>If you find something useful here, a ⭐ is always appreciated.</sub>
-</p>
-
-<p>
-  <a href="https://ehsaancolour.ai.studio/" target="_blank">
-   <img width="170" src="https://github.com/user-attachments/assets/00762234-2f32-40c0-8640-225206908e5a" />
-  </a>
-  <a href="https://ehsaanflow.ai.studio/" target="_blank">
- <img width="170" src="https://github.com/user-attachments/assets/f1f073ca-70f6-418a-8ea8-dbf07780247f" />
-  </a>
-  <a href="https://ehsaanqr.ai.studio/" target="_blank">
- <img width="170" src="https://github.com/user-attachments/assets/432a43cc-999e-4f0d-8674-07443b19ade8" />
-  </a>
-  <a href="https://ehsaanplay.ai.studio/" target="_blank">
- <img width="170" src="https://github.com/user-attachments/assets/7d64243b-7eaa-49c8-bf67-897415f990ee" />
-  </a>
-  <p>
-
-
-**EHSAAN ULLAH**
-
-<a href="mailto:worsmon@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-</a>
-&nbsp;
-<a href="https://github.com/ehsaanullah0">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-&nbsp;
-<a href="https://ehsaan.odoo.com/">
-  <img src="https://img.shields.io/badge/Website-0A84FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website">
-</a>
-
-<sub>Built with curiosity, too many tabs, and the occasional “let's see what happens.”</sub>
-
+<div align="center">
+This app is made by using different ai models and my creativity.
 </div>
+
+<div align="center">
+ <sub>Built with ❤️ for every simplicity lover</sub>
+ </div>
