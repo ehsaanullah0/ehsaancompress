@@ -66,7 +66,7 @@ Whether you're preparing an image for a government website, online form, applica
    <img width="720" height="1600" alt="Screenshot_20261209-222408" src="https://github.com/user-attachments/assets/bc89e5f1-2985-4a55-abdc-461245f5007c" />
     </td>
     <td align="center">
-   <img width="720" height="1600" alt="Screenshot_20261209-222848" src="https://github.com/user-attachments/assets/0e6b8de1-8559-4bb4-acf6-ce39f14d2234" />
+   <img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/23b3ae75-fb5c-4ba7-b876-bf92164cd4c5" />
     </td>
   </tr>
  <table>
