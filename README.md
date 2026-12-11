@@ -4,7 +4,7 @@
 <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Kotlin/kotlin2.svg" >
 <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Android/android2.svg" >
 <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LicenceGPLv3/licencegplv31.svg" >
-<div/>
+</div>
 
 ### **Compress smarter. Keep it clean.**
 
