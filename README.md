@@ -90,11 +90,11 @@ Just get the file small enough and move on.
 
 ## 🛠️ BUILT WITH
 
+* Kotlin
+* Jetpack Ccompose
 * HTML
 * CSS
 * JavaScript
-* Browser-based image processing
-* Google AI Studio
 
 ---
 
