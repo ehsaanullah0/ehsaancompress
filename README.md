@@ -1,6 +1,10 @@
-<p align="center">
+<div align="center">
  <img width="180" height="180" alt="app-logo" src="https://github.com/user-attachments/assets/949e6cda-f29a-4e71-8c0d-fc61ee77a5d1" />
 </p>
+<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Kotlin/kotlin2.svg" >
+<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Android/android2.svg" >
+<img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LicenceGPLv3/licencegplv31.svg" >
+<div/>
 
 ### **Compress smarter. Keep it clean.**
 
