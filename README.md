@@ -107,6 +107,27 @@ Just get the file small enough and move on.
 
 ---
 
+## REPO STRUCTURE
+
+ehsaancompress/
+├── webapp/
+│   ├── public/
+│   ├── src/
+│   ├── index.html
+│   ├── package.json
+│   ├── bun.lock
+│   ├── tsconfig.json
+│   └── vite.config.ts
+│
+├── compressor-app/
+├── m3-expressive/
+├── gradle/
+├── assets/
+├── README.md
+└── Android Gradle files
+
+---
+
 ## 🔐 PRIVACY
 
 EHSAAN COMPRESS is designed with a **local-first approach**.
