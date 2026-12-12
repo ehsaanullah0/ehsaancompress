@@ -107,24 +107,44 @@ Just get the file small enough and move on.
 
 ---
 
-## REPO STRUCTURE
 
+## 📁 REPOSITORY STRUCTURE
+
+```text
 ehsaancompress/
-├── webapp/
-│   ├── public/
-│   ├── src/
+│
+├── 📂 webapp/                 # React + Vite web application
+│   ├── public/                # Static assets and icons
+│   ├── src/                   # Application source code
 │   ├── index.html
 │   ├── package.json
 │   ├── bun.lock
 │   ├── tsconfig.json
 │   └── vite.config.ts
 │
-├── compressor-app/
-├── m3-expressive/
-├── gradle/
-├── assets/
-├── README.md
-└── Android Gradle files
+├── 📂 compressor-app/         # Native Android application
+│
+├── 📂 m3-expressive/          # Material 3 Expressive components
+│
+├── 📂 gradle/                 # Gradle configuration
+│
+├── 📂 assets/                 # Repository images and screenshots
+│
+├── 📄 README.md               # Project documentation
+├── 📄 LICENSE                # Open-source license
+│
+└── ⚙️ Android Gradle files    # Root Android build configuration
+```
+
+### 🧩 PROJECT MODULES
+
+| Module | Description |
+|:--|:--|
+| `webapp/` | Browser-based image compression |
+| `compressor-app/` | Native Android application |
+| `m3-expressive/` | Shared Material 3 Expressive UI components |
+| `gradle/` | Android build configuration |
+| `assets/` | Screenshots and project visuals |
 
 ---
 
